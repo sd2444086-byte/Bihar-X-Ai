@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Bihar X AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="brand">
+      <img src="assets/logo.png" alt="Bihar X AI Logo">
+      <div>
+        <h2>Bihar X AI</h2>
+        <small>Your Intelligence. Our Bihar.</small>
+      </div>
+    </div>
+
+    <button class="nav-btn active" id="newChat">
+      ＋ New Chat
+    </button>
+
+    <button class="nav-btn" id="historyBtn">
+      ◷ Chat History
+    </button>
+
+    <button class="nav-btn" id="memoryBtn">
+      ◈ Memory
+    </button>
+
+    <button class="nav-btn" id="settingsBtn">
+      ⚙ Settings
+    </button>
+
+    <button class="nav-btn" id="aboutBtn">
+      ⓘ About Us
+    </button>
+
+    <button class="nav-btn" id="installBtn">
+      ↓ Install App
+    </button>
+
+    <div class="sidebar-footer">
+      <p>Follow Us</p>
+      <div class="social-links">
+        <a href="#" aria-label="YouTube">YouTube</a>
+        <a href="#" aria-label="Telegram">Telegram</a>
+      </div>
+      <p class="made">Made with ❤️ in Bihar</p>
+    </div>
+
+  </aside>
+
+  <!-- Main Chat -->
+  <main class="main">
+
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu">☰</button>
+
+      <div class="top-brand">
+        <span class="bx">BX</span>
+        <div>
+          <h3>Bihar X AI</h3>
+          <small>● Online</small>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button id="themeBtn" title="Theme">☼</button>
+        <button id="menuBtn" title="More options">⋮</button>
+      </div>
+
+      <div class="dropdown" id="dropdown">
+        <button data-action="new">＋ New Chat</button>
+        <button data-action="history">◷ Chat History</button>
+        <button data-action="settings">⚙ Settings</button>
+        <button data-action="about">ⓘ About Us</button>
+        <button data-action="install">↓ Install App</button>
+      </div>
+    </header>
+
+    <!-- Chat Area -->
+    <section class="chat-area" id="chatArea">
+
+      <div class="watermark">
+        <img src="assets/logo.png" alt="">
+      </div>
+
+      <div class="welcome" id="welcome">
+        <div class="welcome-logo">BX</div>
+        <h1>Welcome to Bihar X AI</h1>
+        <p>नमस्ते! आज मैं आपकी क्या मदद कर सकता हूँ?</p>
+
+        <div class="suggestions">
+          <button>💡 कुछ नया सीखें</button>
+          <button>💻 कोडिंग में मदद</button>
+          <button>🌐 वेब सर्च</button>
+          <button>✨ क्रिएटिव आइडिया</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Message Composer -->
+    <footer class="composer-area">
+      <div class="composer">
+
+        <button id="attachBtn" title="Attach file">📎</button>
+
+        <input type="file" id="imageInput"
+          accept="image/*" hidden>
+
+        <textarea id="message"
+          placeholder="Bihar X AI से कुछ भी पूछें..."
+          rows="1"></textarea>
+
+        <button id="imageBtn" title="Upload image">▧</button>
+        <button id="voiceBtn" title="Voice">🎙</button>
+        <button id="sendBtn" title="Send">➤</button>
+
+      </div>
+
+      <div class="bottom-info">
+        <span>🔒 Privacy First</span>
+        <span>🌐 Multi Language</span>
+        <span>♥ Made in Bihar</span>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- Settings Window -->
+<div class="modal" id="settingsModal">
+  <div class="modal-box">
+    <button class="close" id="closeSettings">✕</button>
+    <h2>⚙ Settings</h2>
+
+    <label for="language">Select Language</label>
+    <select id="language">
+      <option value="hi">हिंदी</option>
+      <option value="en">English</option>
+      <option value="bn">বাংলা</option>
+      <option value="ur">اردو</option>
+      <option value="mr">मराठी</option>
+      <option value="ta">தமிழ்</option>
+      <option value="te">తెలుగు</option>
+      <option value="gu">ગુજરાતી</option>
+      <option value="pa">ਪੰਜਾਬੀ</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="ar">العربية</option>
+      <option value="zh">中文</option>
+      <option value="ja">日本語</option>
+    </select>
+
+    <h3>Privacy</h3>
+    <p>आपकी बातचीत निजी रखने के लिए सुरक्षा सुविधाएँ उपलब्ध होंगी।</p>
+    <p>Chat Memory और Data Deletion अगले चरण में सुरक्षित बैकएंड से जुड़ेंगे।</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
